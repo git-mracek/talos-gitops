@@ -2,7 +2,7 @@ vikunja:
   vikunja:
     image:
       repository: vikunja/vikunja
-      tag: "2.8.0"
+      tag: "2.9.1"
     persistence:
       data:
         enabled: true
